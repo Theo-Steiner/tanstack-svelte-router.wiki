@@ -1,4 +1,4 @@
-tanstack/router **core** packages:
+### tanstack/router **core** packages:
 
 - [router-core](https://github.com/Theo-Steiner/tanstack-svelte-router/tree/beta/packages/router-core/src)
 - [router-devtools](https://github.com/Theo-Steiner/tanstack-svelte-router/tree/beta/packages/router-devtools/src)
@@ -6,7 +6,7 @@ tanstack/router **core** packages:
 - [loaders](https://github.com/Theo-Steiner/tanstack-svelte-router/blob/beta/packages/loaders/src/index.ts)
 - [store](https://github.com/Theo-Steiner/tanstack-svelte-router/blob/beta/packages/store/src/index.ts)
 
-tanstack/**react**-router packages
+### tanstack/**react**-router packages
 
 - [react-router](https://github.com/Theo-Steiner/tanstack-svelte-router/blob/beta/packages/react-router/src/index.tsx)
     - exports
