@@ -1,6 +1,6 @@
 ## tanstack/svelte-router background
 
-Just two days I (@Theo-Steiner) [passive aggressively complained](https://twitter.com/_TheoSteiner/status/1688032636835655680) to @tannerlinsley about there not being a svelte adapter for tanstack/router, Tanner announced tanstack/router to once again become framework agnostic. @Emmanuel-Melon [immediately stepped up and said that they wanted to build the adapter, so I suggested we team up and build the thing together!](https://twitter.com/_TheoSteiner/status/1689158114300575744)
+Just two days after I (@Theo-Steiner) [passive aggressively complained](https://twitter.com/_TheoSteiner/status/1688032636835655680) to @tannerlinsley about there not being a svelte adapter for tanstack/router, Tanner announced tanstack/router to once again become framework agnostic. @Emmanuel-Melon [immediately stepped up and said that they wanted to build the adapter, so I suggested we team up and build the thing together!](https://twitter.com/_TheoSteiner/status/1689158114300575744)
 
 ## tanstack/svelte-router wiki
 
